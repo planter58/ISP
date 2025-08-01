@@ -1,0 +1,26 @@
+{
+  "name": "isp-billing-system",
+  "version": "1.0.0",
+  "description": "Complete billing system for ISP startup in Kenya with M-Pesa integration",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd backend && npm run dev",
+    "client:dev": "cd frontend && npm start",
+    "build": "cd frontend && npm run build",
+    "server:start": "cd backend && npm start",
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "setup": "node setup.js",
+    "migrate": "cd backend && npm run migrate",
+    "seed": "cd backend && npm run seed",
+    "quick-setup": "npm run install:all && npm run migrate && npm run seed",
+    "verify": "node verify-setup.js",
+    "test-system": "npm run verify"
+  },
+  "keywords": ["isp", "billing", "mpesa", "kenya", "internet", "telecom"],
+  "author": "ISP Billing Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
